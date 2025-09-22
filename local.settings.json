@@ -1,0 +1,15 @@
+{
+	"IsEncrypted": false,
+	"Values": {
+		"FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+		"AzureWebJobsStorage": "*",
+		"CosmosDBConnection": "*",
+		"Razorpay:KeyId": "*",
+		"Razorpay:KeySecret": "*"
+	},
+	"Host": {
+		"LocalHttpPort": 7133,
+		"CORS": "*",
+		"CORSCredentials": false
+	}
+}
